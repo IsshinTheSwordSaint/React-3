@@ -1,0 +1,2 @@
+JSX Expression to klamry {} w których można umieścić elementy z JS takie jak string,number,wyrażenia arytmetyczne,wywolanie funkcji, operatory warunkowe.
+Nie można przekazać petli for, deklaracji zmiennej. W JSX używamy className ponieważ class jest zarezerwowanym słowem kluczowym w JavaScript

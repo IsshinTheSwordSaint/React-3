@@ -1,0 +1,20 @@
+const userName = 'Jan Kowalski'; 
+const userAge = 28;
+ 
+const profile = { city: 'Kraków' };
+ 
+const element = (
+ 
+<>
+ 
+<h1>{ const greeting = 'Witaj'; greeting }</h1>
+ 
+<p>Imię: {userName}, wiek: {userAge}</p>
+ 
+<p>Miasto: {profile}</p>
+ 
+<span>Godzina: {new Date().getHours()}:{new Date().getMinutes()}</span>
+ 
+</>
+ 
+);
